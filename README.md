@@ -91,7 +91,7 @@ npm run dev
 ```
 
 UI URL:
-- `http://127.0.0.1:5173` (or Vite-hosted localhost URL)
+- `http://localhost:5173`
 
 ---
 
