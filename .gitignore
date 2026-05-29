@@ -1,0 +1,4 @@
+ui-app/node_modules/
+app/.venv/
+__pycache__/
+*.pyc
